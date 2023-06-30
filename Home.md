@@ -6,7 +6,7 @@ HelloWorld Tours es un programa pensado en para la venta de viajes turísticos, 
 ***
 Lenguaje de Programación utilizado --> Phyton
 ***
-# * Conocimientos Aplicados:
+## * Conocimientos Aplicados:
 
 * Creación de Construcctores
 * Creación de Métodos
