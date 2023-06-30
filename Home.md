@@ -5,7 +5,13 @@ HelloWorld Tours es un programa pensado en para la venta de viajes turísticos, 
 # | Corvalán Emir| Gómez Marcos| Morales Macarena| Reche F. Valentina| Shapasnikoff Florencia| Tejada Francisco|
 
 Lenguaje de Programación utilizado --> Phyton
+
 * Conocimientos Aplicados:
+***
+* Creación de Construcctores
+* Creación de Métodos
+* Empleo de bucles 
 * Creación de Matrices
 * Creación de Clases
 * Creación de base de datos, con conexión a Postgres
+
